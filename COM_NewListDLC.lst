@@ -1,4 +1,4 @@
-26-10-18
+26-12-19
 bg_cafesp001.arc,[Empire Variety SP 2023 Summer Pack]
 bg_cd001.arc,[CUSTOM MAID VOCAL COLLECTION] [Music Dress Set & Vocal Collection Desktop Item]
 bg_cd002.arc,[CUSTOM ORDER MAID VOCAL COLLECTION] [Groove Dress Set & Vocal Collection 2 Desktop Item]
@@ -83,6 +83,9 @@ csv_crshop002.arc,[S-Court CR Shop] [Mini Events Set Vol.2]
 csv_crshop003.arc,[S-Court CR Shop] [Mini Events Set Vol.3]
 csv_crshop004.arc,[S-Court CR Shop] [NPC Mini Events Set]
 csv_crshop005.arc,[S-Court CR Shop] [Mini Events Set Vol.4]
+csv_crshop007.arc,[S-Court CR Shop] [Empire Travel Catalog] [Vol.1]
+csv_crshop008.arc,[S-Court CR Shop] [Empire Pet Catalog] [Vol.2]
+csv_crshop009.arc,[S-Court CR Shop] [Empire Happy Marriage Set]
 csv_cw001.arc,[COM3D2 Shop] [Costume + Shopping Set Vol.1]
 csv_cw002.arc,[COM3D2 Shop] [Costume + Shopping Set Vol.2]
 csv_cw006.arc,[COM3D2 Shop] [Costume + Shopping Set Vol.3]
@@ -130,6 +133,7 @@ csv_eventplus_silent.arc,[COM3D2 Shop] [Yotogi & Karaoke Cohabitation Pack] [Boo
 csv_eventplus_sister.arc,[COM3D2 Shop] [Yotogi & Karaoke Cohabitation Pack] [Imouto]
 csv_exm001.arc,[COM3D2 Shop] [Extra Maid Collection]
 csv_explus001.arc,COM3D2 EX Character Visual Enhancement Pack ft. Masochist & Haraguro
+csv_feisty001.arc,COM3D2 Situation Character Pack [Feisty]
 csv_fessummer2025.arc,Face Edit Parts + Radio Expansion Pack
 csv_gekiama001.arc,COM3D2 Super Sweet Love Pack
 csv_gp001fbp1.arc,[COM3D2 Shop] [Dance - speed up mind]
@@ -224,6 +228,7 @@ csv_omytgc021_add2.arc,[COM3D2 Shop] [Yotogi Class Skills Vol.39 for Innocence T
 csv_omytgc022.arc,[COM3D2 Shop] [Yotogi Class Skills Vol.40]
 csv_omytgc022_add3.arc,[COM3D2 Shop] [Yotogi Class Skills Vol.40 for Bookworm Little Devil Ladylike Maid Secretary Imouto Wary Ojousama and Osananajimi]
 csv_omytgc023.arc,[COM3D2 Shop] [Yotogi Class Skills Vol.41]
+csv_omytgc023_add2,[COM3D2 Shop] [Yotogi Class Skills Vol.41] [Add-on]
 csv_omytgc024.arc,[COM3D2 Shop] [Yotogi Class Skills Vol.SP: Luxury Harem Play Maid]
 csv_omytgc025.arc,[COM3D2 Shop] [Yotogi Class Skills Vol.SP: ASMR Flirting Sex Maid & ASMR Scolding Sex Maid]
 csv_omytgc026.arc,[COM3D2 Shop] [Yotogi Class Skills Vol.42]
@@ -248,6 +253,7 @@ csv_omytgc037.arc,"COM3D2 Orgy Situation Pack & Yotogi Class SP â€˜Orgy Empireâ€
 csv_omytgc038_add.arc,"COM3D2 Yotogi Class SP Harem Empire + Harem King feat. Muku, Majime, Rindere, Ladylike, Imouto, Ojousama, Friendly"
 csv_omytgc039.arc,COM3D2 Yotogi Class Intimate Love SP Happy Pillow Talk Maid
 csv_omytgc040.arc,COM3D2 Yotogi Class Flirty Love SP Angelic June Bride Maid
+csv_omytgc041.arc,"[COM3D2 Shop] Yotogi Class Vol.49 "Super Sweet Melty Mama Maid" Ver. Muku, Majime, Rindere, Long-lost Friend, Friendly, Proper Lady"
 csv_onsenryokan001.arc,[COM3D2 Shop] [Special Service Pack] [Hot Spring Inn]
 csv_ordermade001_gp001fb.arc,[COM3D2 Append] [COM3D2 GP-01FB Compatibility Pack] [Yandere]
 csv_ordermade002_gp001fb.arc,[COM3D2 Append] [COM3D2 GP-01FB Compatibility Pack] [Oneechan]
@@ -284,6 +290,7 @@ csv_personal_om015.arc,COM3D2 Personality Pack T Lovely
 csv_personal_om015plus.arc,COM3D2 Personality Pack T Lovely - Training Expansion Pack
 csv_personal_om015plus2.arc,COM3D2 Personality Pack T Lovely - Training Expansion Pack Vol 2
 csv_puremaniac001.arc,"COM3D2 Pure & Maniac After Marriage feat. Pure, Serious, Rindere, Wary, Ojousama, Osananajimi"
+csv_radiokaraoke001.arc,COM3D2 Karaoke & Radio Party SP
 csv_rcc001.arc,COM3D2 Romance City Newsletter
 csv_rcc002.arc,COM3D2 Romance City Newsletter Vol.2
 csv_rcc003.arc,COM3D2 Romance City Newsletter Vol.3
@@ -513,6 +520,8 @@ parts_dlc575.arc,[COM3D2 Shop] [Costume Set] [Vol.84]
 parts_dlc578.arc,[COM3D2 Shop] [Costume Set] [Vol.85]
 parts_dlc582.arc,[COM3D2 Shop] [Costume Set] [Vol.87]
 parts_dlc584.arc,[COM3D2 Shop] [Costume Set] [Vol.89]
+arts_dlc587.arc,[COM3D2 Shop] [Costume Set] [Vol.90] (2)
+arts_dlc589.arc,[COM3D2 Shop] [Costume Set] [Vol.91]
 parts_free002.arc,[COM3D2 Shop] [Valentine 2021 Set]
 parts_free005.arc,[COM3D2 Shop] [Hat and Paper Hat Set]
 parts_ggcc.arc,[GoGo Curry Collaboration Costume Set]
